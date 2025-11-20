@@ -1,0 +1,325 @@
+body {
+	font-family: 'Open Sans', sans-serif;
+	background-color: #F8F8F8;
+}
+
+
+
+.fixed-top-div {
+	position: fixed;
+	right: 0;
+	left: 0;
+	z-index: 1030;
+	top: 0;
+}
+
+.vcenter {
+	display: inline-block;
+	vertical-align: middle;
+	float: none;
+}
+
+.sablon {
+	background-image: url('../../img/header sablon.png');
+	background-repeat: no-repeat;
+	background-size: cover;	
+}
+.bahan {
+	background-image: url('../../img/header bahan.png');
+	background-repeat: no-repeat;
+	background-size: cover;	
+}
+.design {
+	background-image: url('../../img/header design.png');
+	background-repeat: no-repeat;
+	background-size: cover;	
+}
+
+.top-25 {
+	top: 25%;
+}
+
+.education-header span {
+	font-weight: bold;
+	color: #FFFFFF;
+}
+
+.row-flex {
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.flex-center {
+	align-items: center;
+	justify-content: center;
+}
+
+.col-flex {
+	display: flex;
+	flex-direction: column;
+}
+
+.education-what {
+	background-color: #FFFFFF;
+	padding: 50px 20px;
+}
+
+.education-what span {
+	color: #282D49;
+	font-weight: bold;
+}
+
+.education-what p {
+	color: #414559;
+}
+
+.blog-grey {
+	background-color: #ecf0f1;
+	padding: 50px 20px;
+}
+
+.blog-grey span {
+	color: #282D49;
+	font-weight: bold;
+}
+
+.blog-grey p {
+	color: #414559;
+}
+
+.blog-grey .btn {
+	background: #63D5D9;
+	border-radius: 2px;
+	font-weight: bold;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #FFFFFF;
+}
+
+.education-benefit {
+	background-color: #FFFFFF;
+	padding: 20px;
+}
+
+.education-benefit span {
+	color: #282D49;
+	font-weight: bold;
+}
+
+.education-benefit p {
+	color: #414559;
+}
+
+.education-start {
+	background-color: #fff;
+	padding: 20px;
+}
+
+.education-start span {
+	color: #414559;
+}
+
+.education-start .btn-blog {
+	background: #30B1AD;
+	border-radius: 2px;
+	font-weight: bold;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #FFFFFF;
+}
+
+.education-start .btn-browse {
+	background: #FFFFFF;
+	border-radius: 2px;
+	border: 1px solid #63D5D9;
+	font-weight: bold;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #63D5D9;
+}
+
+.education-start .row {
+	margin-top: 10px;
+}
+
+.table-benefit {
+	margin-top: 20px;
+	margin-bottom: 10px;
+}
+
+.table-benefit .tr-hidden {
+	display: none;
+}
+
+.table-benefit th:nth-child(4),
+.table-benefit td:nth-child(4) {
+	background-color: #ecf0f1;
+}
+
+.table-benefit th:not(.th-left), 
+.table-benefit td:not(.th-left) {
+	text-align: center;
+}
+
+.table-benefit th {
+	color: #353639;
+	font-size: 16px;
+	padding: 10px !important;
+}
+
+.table-benefit tr:not(.tr-view) td {
+	color: #666666;
+	font-size: 14px;
+	padding: 10px !important;
+}
+
+.table-benefit .tr-view {
+	color: #33B7E9 !important;
+	font-weight: bold;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.education-footer {
+	background-color: #282D49;
+	padding: 30px;
+	color: #FFFFFF;
+	padding-bottom: 60px;
+}
+
+.footer-ojk span {
+	display: block;
+	margin-bottom: 10px;
+}
+
+.footer-link a {
+	display: block;
+	color: #FFFFFF;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	text-decoration: none;
+}
+
+.footer-follow span {
+	font-weight: bold;
+}
+
+.footer-follow i {
+	margin-right: 10px;
+}
+
+.footer-follow a {
+	display: block;
+	color: #FFFFFF;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	text-decoration: none;
+}
+
+.footer-copy span {
+	font-weight: bold;
+}
+
+.footer-copy p {
+	margin-top: 10px;
+}
+
+
+
+* {box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}

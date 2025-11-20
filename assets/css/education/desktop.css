@@ -1,0 +1,154 @@
+/*NAVBAR START*/
+.navbar-default {
+	height: 65px;
+}
+
+.navbar-default .navbar-brand {
+	font-size: 20px;
+	line-height: 35px;
+}
+
+.li-signup a {
+	padding-top: 12.5px !important;
+}
+
+.li-signup button {
+	height: 40px;
+	width: 120px;
+	border-radius: 2px;
+	padding: 0;
+	border: 0;
+}
+
+.navbar-default .navbar-nav li a {
+	font-size: 16px;
+	line-height: 35px;
+}
+
+.navbar-nav .dropdown-menu {
+	margin-top: -15px !important;
+}
+
+.navbar-nav .dropdown-menu li {
+	margin: 0;
+}
+
+.navbar-nav .dropdown-menu li a {
+	padding: 3px 20px;
+	font-size: 13px !important;
+}
+
+.navbar-nav .dropdown-menu::after {
+	top: -7px;
+	right: 15px;
+	border-right: 8px solid transparent;
+	border-bottom: 8px solid #414559;
+	border-left: 8px solid transparent;
+}
+
+.navbar-nav .dropdown-menu img {
+	width: 18px;
+	margin-right: 10px;
+}
+
+.navbar-nav .dropdown-toggle img {
+	width: 18px;
+}
+
+.dropdown-profile .dropdown-toggle img {
+	width: 30px;
+}
+/*NAVBAR END*/
+
+.education-header {
+	height: 180px;
+}
+
+.education-header span {
+	font-size: 45px;
+}
+
+.education-what {
+	min-height: 340px;
+}
+
+.education-what span {
+	font-size: 40px;
+	margin-bottom: 20px;
+}
+
+.education-what p {
+	font-size: 18px;
+}
+
+.blog-grey {
+	min-height: 340px;
+}
+
+.blog-grey span {
+	font-size: 40px;
+	margin-bottom: 20px;
+}
+
+.blog-grey p {
+	font-size: 18px;
+}
+
+.blog-grey .btn {
+	font-size: 16px;
+	margin-top: 10px;
+}
+
+.education-benefit {
+	min-height: 640px;
+}
+
+.education-benefit span {
+	font-size: 30px;
+	margin-bottom: 10px;
+}
+
+.education-benefit p {
+	font-size: 14px;
+}
+
+.education-start {
+	min-height: 210px;
+}
+
+.education-start span {
+	font-size: 24px;
+	margin-bottom: 10px;
+}
+
+.footer-ojk span {
+	display: block;
+	font-size: 14px;
+}
+
+.footer-link a {
+	display: block;
+	font-size: 14px;
+}
+
+.footer-follow span {
+	font-size: 14px;
+}
+
+.footer-follow i {
+	font-size: 20px;
+}
+
+.footer-follow a {
+	display: block;
+	font-size: 14px;
+}
+
+.footer-copy span {
+	font-size: 16px;
+}
+
+.footer-copy p {
+	margin-top: 10px;
+	font-size: 12px;
+}

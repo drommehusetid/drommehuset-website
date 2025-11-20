@@ -1,0 +1,400 @@
+/*NAVBAR START*/
+.navbar-default {
+	height: 65px;
+}
+
+.navbar-default .navbar-brand {
+	font-size: 16px;
+	line-height: 35px;
+}
+
+.navbar-default .navbar-nav li a {
+	text-transform: none;
+	line-height: 0;
+	font-size: 16px;
+}
+
+.navbar-collapse .navbar-nav {
+	overflow-y: scroll;
+	height: 100vh;
+	margin-bottom: 60px;
+}
+
+.navbar-collapse .navbar-nav li {
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+
+.navbar-collapse .navbar-nav li.dropdown-profile {
+	margin-top: 30px;
+	margin-bottom: 140px;
+}
+
+.navbar-collapse .navbar-nav li.dropdown-profile .dropdown-toggle img {
+	width: 60px;
+}
+
+.navbar-collapse .navbar-nav .dropdown-profile .dropdown-menu li a {
+	font-weight: bold !important;
+}
+
+.navbar-collapse .dropdown-profile .dropdown-toggle {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+.navbar-collapse .dropdown-profile .li-notif {
+	display: block !important;
+}
+
+.navbar-collapse .dropdown-profile .li-notif i {
+	margin-right: 10px;
+}
+
+.navbar-header {
+	background-color: #282D49;
+}
+
+.navbar-collapse {
+	background-color: #282D49;
+	overflow: hidden;
+	height: 100vh;
+	border: 0;
+}
+
+.li-login span {
+	display: inline;
+}
+
+.li-signup a {
+	padding-top: 10px !important;
+}
+
+.li-signup button {
+	text-transform: none;
+	background: none !important;
+	border: 0 !important;
+	text-align: left;
+	height: 0;
+	line-height: 0;
+	font-size: 16px;
+	padding: 0;
+	vertical-align: unset !important;
+}
+
+.dropdown .change-language {
+	font-size: 16px;
+	color: #FFFFFF;
+	font-weight: bold;
+	padding-left: 15px;
+	display: block !important;
+}
+
+.navbar-nav .dropdown-menu {
+	display: block;
+	margin-top: 0 !important;
+	background-color: transparent;
+	border: 0;
+	box-shadow: none !important;
+	padding: 0;
+}
+
+.navbar-nav .dropdown-menu li {
+	margin-left: 15px;
+	margin-top: 20px !important;
+	margin-bottom: 20px !important;
+}
+
+.navbar-nav .dropdown-menu input,
+.navbar-nav .dropdown-menu a {
+	display: inline !important;
+}
+
+.navbar-nav .dropdown-menu li a {
+	display: inline !important;
+	padding: 0;
+	background-color: transparent !important;
+	text-decoration: none;
+	font-weight: normal !important;
+	font-size: 15px !important;
+}
+
+.navbar-nav .dropdown-menu::after {
+	display: none;
+}
+
+.navbar-nav .dropdown-menu img {
+	width: 18px;
+	margin-right: 10px;
+}
+
+.navbar-nav .dropdown-toggle {
+	display: none !important;
+}
+
+.navbar-nav .dropdown-menu label {
+	cursor: pointer;
+}
+
+.navbar-nav .dropdown-menu input[type="checkbox"] + label:before {
+	border: 1px solid #22263E;
+	border-radius: 2px;
+	background-color: #303658;
+	content: "\00a0";
+	display: inline-block;
+	height: 20px;
+	width: 20px;
+	margin-right: 15px;
+	vertical-align: middle;
+}
+
+.navbar-nav .dropdown-menu input[type="checkbox"]:checked + label:before {
+	color: #FFFFFF;
+	content: "\2713";
+	text-align: center;
+}
+
+.navbar-nav .dropdown-menu input[type="checkbox"]:checked + label:after {
+	font-weight: bold;
+}
+
+.dropdown-profile .dropdown-toggle {
+	display: block !important;
+}
+
+.dropdown-profile .dropdown-toggle img {
+	width: 30px;
+}
+
+.navbar-toggle {
+	margin-top: 18px !important;
+	border: 0 !important;
+	background: transparent !important;
+}
+
+.navbar-toggle:hover {
+	background: transparent !important;
+}
+
+.navbar-toggle .icon-bar {
+	background-color: #FFF !important;
+	width: 22px;
+	transition: all 0.2s;
+}
+
+.navbar-toggle .top-bar {
+	transform: rotate(45deg);
+	transform-origin: 10% 10%;
+}
+
+.navbar-toggle .middle-bar {
+	opacity: 0;
+}
+
+.navbar-toggle .bottom-bar {
+	transform: rotate(-45deg);
+	transform-origin: 10% 90%;
+}
+
+.navbar-toggle.collapsed .top-bar {
+	transform: rotate(0);
+}
+
+.navbar-toggle.collapsed .middle-bar {
+	opacity: 1;
+}
+
+.navbar-toggle.collapsed .bottom-bar {
+	transform: rotate(0);
+}
+
+#navbar-compare-mobile {
+	padding: 0;
+	margin-top: 12.5px !important;
+	padding-right: 20px;
+}
+
+#navbar-compare-mobile img {
+	width: 20px;
+}
+/*NAVBAR END*/
+
+.education-header {
+	height: 215px;
+}
+
+.education-header span {
+	font-size: 24px;
+}
+
+.education-what {
+	min-height: 490px;
+}
+
+.education-what span {
+	font-size: 20px;
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.education-what p {
+	font-size: 13px;
+	text-align: center;
+}
+
+.blog-grey {
+	min-height: 700px;
+}
+
+.blog-grey span {
+	font-size: 20px;
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.blog-grey p {
+	font-size: 13px;
+	text-align: center;
+}
+
+.blog-grey .btn {
+	font-size: 16px;
+	margin-top: 10px;
+}
+
+.education-benefit {
+	min-height: 960px;
+}
+
+.education-benefit span {
+	font-size: 20px;
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.education-benefit p {
+	font-size: 13px;
+	text-align: center;
+}
+
+.benefit-tab {
+	background-color: #FFFFFF;
+	border-radius: 2px;
+	border: 1px solid #DBDDED;
+	text-align: center;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	cursor: pointer;
+}
+
+.benefit-tab.active {
+	background-color: #485393;
+	border-radius: 2px;
+	border: 1px solid #DBDDED;
+	text-align: center;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	cursor: pointer;
+}
+
+.benefit-tab span {
+	color: #485393;
+	font-size: 10px;
+}
+
+.benefit-tab.active span {
+	color: #FFFFFF;
+	font-size: 10px;
+}
+
+.benefit-mobile {
+	margin-top: 10px;
+}
+
+.benefit-mobile table td {
+	line-height: 1 !important;
+	padding-left: 20px !important;
+}
+
+.benefit-mobile table td span:nth-child(1) {
+	display: block;
+	color: #B8BAC5;
+	font-size: 10px;
+	text-transform: uppercase;
+	text-align: left;
+	font-weight: bold;
+}
+
+.benefit-mobile table td span:nth-child(2) {
+	display: block;
+	color: #303868;
+	font-size: 12px;
+	text-align: left;
+}
+
+.education-start {
+	min-height: 300px;
+}
+
+.education-start span {
+	font-size: 13px;
+	margin-bottom: 10px;
+}
+
+.education-start .btn {
+	font-size: 16px;
+	margin-top: 10px;
+}
+
+.education-footer {
+	text-align: center;
+}
+
+.footer-ojk span {
+	font-size: 12px;
+}
+
+.footer-link {
+	margin-top: 20px;
+}
+
+.footer-link a {
+	display: block;
+	font-size: 13px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.footer-follow {
+	margin-top: 20px;
+}
+
+.footer-follow span {
+	display: block;
+	font-size: 12px;
+}
+
+.footer-follow i {
+	font-size: 30px;
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+.footer-follow a {
+	display: inline;
+}
+
+.footer-copy {
+	margin-top: 20px;
+}
+
+.footer-copy span {
+	font-size: 12px;
+}
+
+.footer-copy p {
+	font-size: 10px;
+}

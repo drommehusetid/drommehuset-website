@@ -1,0 +1,180 @@
+
+
+.education-header {
+	height: 215px;
+}
+
+.education-header span {
+	font-size: 30px;
+}
+
+.education-what {
+	min-height: 490px;
+}
+
+.education-what span {
+	font-size: 20px;
+	text-align: center;
+	margin-top: 30px;
+	margin-bottom: 20px;
+}
+
+.education-what p {
+	font-size: 16px;
+	text-align: left;
+}
+
+.blog-grey {
+	min-height: 700px;
+}
+
+.blog-grey span {
+	font-size: 20px;
+	text-align: center;
+	margin-top: 30px;
+	margin-bottom: 20px;
+}
+
+.blog-grey p {
+	font-size: 16px;
+	text-align: left;
+}
+
+.blog-grey .btn {
+	font-size: 16px;
+	margin-top: 10px;
+}
+
+.education-benefit {
+	min-height: 960px;
+}
+
+.education-benefit span {
+	font-size: 20px;
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.education-benefit p {
+	font-size: 13px;
+	text-align: center;
+}
+
+.benefit-tab {
+	background-color: #FFFFFF;
+	border-radius: 2px;
+	border: 1px solid #DBDDED;
+	text-align: center;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	cursor: pointer;
+}
+
+.benefit-tab.active {
+	background-color: #485393;
+	border-radius: 2px;
+	border: 1px solid #DBDDED;
+	text-align: center;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	cursor: pointer;
+}
+
+.benefit-tab span {
+	color: #485393;
+	font-size: 10px;
+}
+
+.benefit-tab.active span {
+	color: #FFFFFF;
+	font-size: 10px;
+}
+
+.benefit-mobile {
+	margin-top: 10px;
+}
+
+.benefit-mobile table td {
+	line-height: 1 !important;
+	padding-left: 20px !important;
+}
+
+.benefit-mobile table td span:nth-child(1) {
+	display: block;
+	color: #B8BAC5;
+	font-size: 10px;
+	text-transform: uppercase;
+	text-align: left;
+	font-weight: bold;
+}
+
+.benefit-mobile table td span:nth-child(2) {
+	display: block;
+	color: #303868;
+	font-size: 12px;
+	text-align: left;
+}
+
+.education-start {
+	min-height: 300px;
+}
+
+.education-start span {
+	font-size: 18px;
+	margin-bottom: 10px;
+}
+
+.education-start .btn {
+	margin-top: 10px;
+}
+
+.education-footer {
+	text-align: center;
+}
+
+.footer-ojk span {
+	font-size: 12px;
+}
+
+.footer-link {
+	margin-top: 20px;
+}
+
+.footer-link a {
+	display: block;
+	font-size: 13px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.footer-follow {
+	margin-top: 20px;
+}
+
+.footer-follow span {
+	display: block;
+	font-size: 12px;
+}
+
+.footer-follow i {
+	font-size: 30px;
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+.footer-follow a {
+	display: inline;
+}
+
+.footer-copy {
+	margin-top: 20px;
+}
+
+.footer-copy span {
+	font-size: 12px;
+}
+
+.footer-copy p {
+	font-size: 10px;
+}
